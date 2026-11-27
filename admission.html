@@ -1,495 +1,320 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Student Registration | Iqra Learn</title>
 
 <link rel="stylesheet" href="style.css">
-
 </head>
-
 
 <body>
 
-
 <header>
-
 <nav class="navbar">
 
-
 <div class="logo-box">
-
-<img src="logo.jpg" alt="Logo">
+<img src="logo.jpg" alt="Iqra Learn Logo">
 
 <div>
 <h1>IQRA LEARN</h1>
 <p>ONLINE</p>
 </div>
-
 </div>
 
-
-
 <ul class="nav-links">
-
 <li><a href="index.html#home">Home</a></li>
-
 <li><a href="index.html#courses">Courses</a></li>
-
 <li><a href="index.html#about">About</a></li>
-
 <li><a href="admission.html">Admission Form</a></li>
-
 <li><a href="fee.html">Hadiya / Fee</a></li>
-
 <li><a href="index.html#contact">Contact</a></li>
-
 </ul>
 
-
 </nav>
-
 </header>
-
-
-
 
 <section class="student-form">
 
-
 <h1>Student Information:</h1>
 
+<form id="admissionForm">
 
+<label>Student Full Name *</label>
+<input
+type="text"
+name="Student Full Name"
+placeholder="Student Full Name"
+required
+>
 
-<form action="https://formsubmit.co/iqralearn826@gmail.com" method="POST">
-
-
-
-<label>
-Student Full Name *
-</label>
-
-<input type="text" 
-name="Student Full Name" 
-placeholder="Student Full Name" 
-required>
-
-
-
-
-<label>
-Student Age *
-</label>
-
-<input type="number" 
-name="Student Age" 
+<label>Student Age *</label>
+<input
+type="number"
+name="Student Age"
 placeholder="Student Age"
-required>
+min="1"
+max="120"
+required
+>
 
-
-
-
-<label>
-Student Gender *
-</label>
-
-
+<label>Student Gender *</label>
 <select name="Student Gender" required>
-
-<option value="">
-Select Gender
-</option>
-
-<option>
-Male
-</option>
-
-<option>
-Female
-</option>
-
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
 </select>
 
-
-
-
-
-<label>
-Select Course *
-</label>
-
-
+<label>Select Course *</label>
 <select name="Course" required>
-
-
-<option value="">
-Choose Course
-</option>
-
-
-<option>
-Noorani Qaida
-</option>
-
-
-<option>
-Quran Recitation
-</option>
-
-
-<option>
-Quran Memorisation (Hifz)
-</option>
-
-
-<option>
-Quran Translation
-</option>
-
-
-<option>
-Islamic Studies
-</option>
-
-
+<option value="">Choose Course</option>
+<option>Noorani Qaida</option>
+<option>Quran Recitation</option>
+<option>Quran Memorisation (Hifz)</option>
+<option>Quran Translation</option>
+<option>Islamic Studies</option>
 </select>
 
-
-
-
-
-
-<label>
-Teacher Gender Choice *
-</label>
-
-
+<label>Teacher Gender Choice *</label>
 <select name="Teacher Preference" required>
-
-
-<option>
-Male Teacher
-</option>
-
-
-<option>
-Female Teacher
-</option>
-
-
-<option>
-Anyone
-</option>
-
-
+<option>Male Teacher</option>
+<option>Female Teacher</option>
+<option>Anyone</option>
 </select>
-
-
-
-
-
-
 
 <h2>Select Your Preferred Teaching Days</h2>
 
-
-<label>
-Select Teaching Days *
-</label>
-
-
+<label>Select Teaching Days *</label>
 
 <div class="days">
-
 
 <label>
 <input type="checkbox" name="Monday" value="Yes">
 Monday
 </label>
 
-
 <label>
 <input type="checkbox" name="Tuesday" value="Yes">
 Tuesday
 </label>
-
 
 <label>
 <input type="checkbox" name="Wednesday" value="Yes">
 Wednesday
 </label>
 
-
 <label>
 <input type="checkbox" name="Thursday" value="Yes">
 Thursday
 </label>
-
 
 <label>
 <input type="checkbox" name="Friday" value="Yes">
 Friday
 </label>
 
-
 </div>
 
-
-
-
-
-
-<label>
-Preferred Class Time *
-</label>
-
-
+<label>Preferred Class Time *</label>
 <select name="Class Time" required>
-
 <option>1 PM</option>
-
 <option>2 PM</option>
-
 <option>3 PM</option>
-
 <option>4 PM</option>
-
 <option>5 PM</option>
-
 <option>6 PM</option>
-
 <option>7 PM</option>
-
 </select>
 
-
-
-
-
-
-
-<label>
-Class Duration *
-</label>
-
-
+<label>Class Duration *</label>
 <select name="Class Duration" required>
-
-
-<option>
-30 Minutes
-</option>
-
-
-<option>
-45 Minutes
-</option>
-
-
-<option>
-1 Hour
-</option>
-
-
+<option>30 Minutes</option>
+<option>45 Minutes</option>
+<option>1 Hour</option>
 </select>
-
-
-
-
-
-
 
 <h1>Parent's Information:</h1>
 
-
-
-
-<label>
-Parent / Guardian Name *
-</label>
-
-
-<input type="text"
+<label>Parent / Guardian Name *</label>
+<input
+type="text"
 name="Parent Name"
 placeholder="Parent Name"
-required>
+required
+>
 
-
-
-
-
-<label>
-Relationship With Child *
-</label>
-
-
-<input type="text"
+<label>Relationship With Child *</label>
+<input
+type="text"
 name="Relationship"
 placeholder="Relationship with Child"
-required>
+required
+>
 
-
-
-
-
-
-<label>
-Email *
-</label>
-
-
-<input type="email"
+<label>Email *</label>
+<input
+type="email"
 name="Parent Email"
 placeholder="Email Address"
-required>
+required
+>
 
-
-
-
-
-
-<label>
-WhatsApp Number *
-</label>
-
-
-<input type="tel"
+<label>WhatsApp Number *</label>
+<input
+type="tel"
 name="WhatsApp Number"
 placeholder="Phone Number"
-required>
-
-
-
-
-
-
+required
+>
 
 <h1>Other Information:</h1>
 
-
-
-
-<label>
-City *
-</label>
-
-
-<input type="text"
+<label>City *</label>
+<input
+type="text"
 name="City"
 placeholder="City"
-required>
+required
+>
 
-
-
-
-
-<label>
-State *
-</label>
-
-
-<input type="text"
+<label>State *</label>
+<input
+type="text"
 name="State"
 placeholder="State"
-required>
+required
+>
 
-
-
-
-
-<label>
-Country *
-</label>
-
-
-<input type="text"
+<label>Country *</label>
+<input
+type="text"
 name="Country"
 placeholder="Country"
-required>
+required
+>
 
-
-
-
-
-
-
-<label>
-Any Additional Comments For Us?
-</label>
-
-
-<textarea 
+<label>Any Additional Comments For Us?</label>
+<textarea
 name="Additional Comments"
-placeholder="Optional">
-</textarea>
-
-
-
-
-
-
-
+placeholder="Optional"
+></textarea>
 
 <h2>Last Step:</h2>
 
-
-
 <label>
-
-
-<input type="checkbox"
+<input
+type="checkbox"
 name="Consent"
-required>
-
-
-I Consent to Receive SMS, Email or Whatsapp Notifications, Alerts & Periodical Academics Related Communication from Iqra Learn.
-
-
+required
+>
+I Consent to Receive SMS, Email or Whatsapp
+Notifications, Alerts & Periodical Academics
+Related Communication from Iqra Learn.
 </label>
 
-
-
-
-
-
-
-
-<!-- FormSubmit Settings -->
-
-
-<input type="hidden" name="_subject" value="New Student Registration - Iqra Learn">
-
-
-<input type="hidden" name="_captcha" value="false">
-
-
-<input type="hidden" name="_next" value="https://iqralearn8.github.io/iqralearn/thankyou.html">
-
-
-
-
-
-
 <button type="submit">
-
 Submit Application
-
 </button>
 
-
-
-
 </form>
-
-
 </section>
 
+<script>
 
+document.getElementById("admissionForm")
+.addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+const form = this;
+
+if (!form.reportValidity()) {
+return;
+}
+
+const data = new FormData(form);
+
+const days = [
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday",
+"Friday"
+].filter(day => data.has(day));
+
+if (days.length === 0) {
+alert("Please select at least one teaching day.");
+return;
+}
+
+const get = name => data.get(name) || "Not provided";
+
+const message = `*NEW STUDENT ADMISSION*
+*IQRA LEARN ONLINE*
+
+----------------------------
+
+*STUDENT INFORMATION*
+
+Student Name: ${get("Student Full Name")}
+Student Age: ${get("Student Age")}
+Student Gender: ${get("Student Gender")}
+Selected Course: ${get("Course")}
+Teacher Preference: ${get("Teacher Preference")}
+
+----------------------------
+
+*CLASS PREFERENCES*
+
+Teaching Days: ${days.join(", ")}
+Preferred Time: ${get("Class Time")}
+Class Duration: ${get("Class Duration")}
+
+----------------------------
+
+*PARENT INFORMATION*
+
+Parent Name: ${get("Parent Name")}
+Relationship: ${get("Relationship")}
+Email: ${get("Parent Email")}
+WhatsApp Number: ${get("WhatsApp Number")}
+
+----------------------------
+
+*LOCATION*
+
+City: ${get("City")}
+State: ${get("State")}
+Country: ${get("Country")}
+
+----------------------------
+
+*ADDITIONAL COMMENTS*
+
+${get("Additional Comments")}
+
+----------------------------
+
+Communication Consent: Yes
+
+*Application submitted through Iqra Learn Online admission form.*`;
+
+const whatsappNumber = "447842524358";
+
+const whatsappURL =
+"https://wa.me/" +
+whatsappNumber +
+"?text=" +
+encodeURIComponent(message);
+
+window.location.href = whatsappURL;
+
+});
+
+</script>
 
 </body>
-
 </html>
